@@ -1,0 +1,57 @@
+name: Bug report
+description: Something in Tuckbox or its Chrome extension doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **Never paste passwords, notes, recovery keys or anything from your vault here.**
+        For a security problem, use **Security → Report a vulnerability** instead of a public issue.
+  - type: input
+    id: version
+    attributes:
+      label: Tuckbox version
+      description: Click the Tuckbox menu bar icon; the version is at the top.
+      placeholder: "1.2.1"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and chip
+      description: Apple menu → About This Mac.
+      placeholder: "macOS 15.2, Apple M2"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where is the problem?
+      options:
+        - Installing or opening the app
+        - Clipboard history
+        - Locked items, Touch ID or PIN
+        - Password vault
+        - Chrome extension
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version (for extension problems)
+      placeholder: "Chrome 131"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead. Screenshots help, but hide anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open Tuckbox with ⌘⇧V
+        2. ...

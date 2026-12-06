@@ -1,0 +1,30 @@
+Tuckbox License
+
+Copyright (c) 2026 Husnain Gohar. All rights reserved.
+
+Tuckbox (the Mac app and its Chrome extension, together "the Software") is free to download and use.
+
+1. You may install and use the Software on any number of Macs, for personal or business use, at no cost.
+
+2. You may share links to this repository and its releases. You may not sell the Software, or distribute copies
+   of it, modified or not, from anywhere other than this repository, without written permission from the author.
+
+3. You may not modify, decompile, disassemble or reverse engineer the Software, or use its code, design or name
+   in another product, except where the law allows it despite this limit.
+
+4. The Software stays the property of the author. The name "Tuckbox" and its logo may not be used to suggest
+   endorsement without permission.
+
+5. Future paid versions (for example "Tuckbox Pro") may come with their own terms. This license covers the free
+   releases published in this repository.
+
+6. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+   TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING LOSS OF DATA OR PASSWORDS, WHETHER IN
+   AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+   OTHER DEALINGS IN THE SOFTWARE.
+
+   Keep your recovery key safe and keep backups of anything important. Without your master password or recovery
+   key, a password vault cannot be opened by anyone, including the author.
+
+The guides and images in this repository may be shared with credit to the author.

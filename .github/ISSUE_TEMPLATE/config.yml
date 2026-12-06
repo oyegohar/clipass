@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Install help
+    url: https://github.com/oyegohar/tuckbox/blob/main/INSTALL.md
+    about: Step-by-step install guide, with fixes for common problems.
+  - name: Report a security problem privately
+    url: https://github.com/oyegohar/tuckbox/security/advisories/new
+    about: Please don't report security problems in a public issue.

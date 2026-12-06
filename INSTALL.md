@@ -1,0 +1,260 @@
+# Install Tuckbox, step by step
+
+This guide takes about five minutes. It covers the Mac app, the first-time security prompt from macOS, and the
+Chrome extension. At the end are [updating](#-updating), [uninstalling](#-uninstalling) and
+[fixes for common problems](#-troubleshooting).
+
+**Contents**
+
+1. [Check your Mac](#-step-1-check-your-mac)
+2. [Download Tuckbox](#-step-2-download-tuckbox)
+3. [Move it to Applications](#-step-3-move-it-to-applications)
+4. [Open it the first time](#-step-4-open-it-the-first-time)
+5. [Allow pasting](#-step-5-allow-pasting)
+6. [Add the Chrome extension](#-step-6-add-the-chrome-extension) (optional)
+7. [Set up the password vault](#-step-7-set-up-the-password-vault) (optional)
+
+> [!NOTE]
+> **Why does macOS warn you about Tuckbox?** Apple lets an app open without a warning only when its maker pays for
+> an Apple Developer ID and Apple checks ("notarizes") each version. Tuckbox doesn't have that yet, so macOS says
+> it can't verify the app. You allow it once and macOS remembers. If you'd like to be sure your download is the
+> real one, check its SHA-256 in [Step 2](#-step-2-download-tuckbox).
+
+## 💻 Step 1: Check your Mac
+
+Click the **Apple menu  → About This Mac**.
+
+- **Chip** must say **Apple M1** or newer (M2, M3, M4 and so on). Tuckbox doesn't run on Intel Macs yet.
+- **macOS** must be **12 Monterey** or later.
+
+Note your macOS version: Step 4 is different for macOS 15 and later.
+
+## 📥 Step 2: Download Tuckbox
+
+1. Open the [latest release](https://github.com/oyegohar/tuckbox/releases/latest).
+2. Under **Assets**, click **`Tuckbox-1.2.1-arm64.dmg`**. It goes to your **Downloads** folder.
+
+<details>
+<summary><b>Optional: check that the download is genuine</b></summary>
+
+Each release lists a SHA-256 for the DMG in its notes and in `SHA256SUMS.txt`. To compare:
+
+1. Open **Terminal** (Applications → Utilities → Terminal).
+2. Type this and press `Return`:
+
+   ```sh
+   shasum -a 256 ~/Downloads/Tuckbox-1.2.1-arm64.dmg
+   ```
+
+3. The long line of letters and numbers it prints must match the release's SHA-256 exactly. If it doesn't, delete
+   the file and download it again from this page only.
+
+</details>
+
+## 📂 Step 3: Move it to Applications
+
+1. Double-click **`Tuckbox-1.2.1-arm64.dmg`** in Downloads. A window opens with the Tuckbox icon and an
+   Applications folder.
+2. **Drag the Tuckbox icon onto the Applications folder.**
+3. Close the window, then eject the disk: in Finder's sidebar, click the ⏏ next to **Tuckbox 1.2.1**.
+
+Always open Tuckbox from your Applications folder, not from the disk image.
+
+## 🔓 Step 4: Open it the first time
+
+Pick the steps for your macOS version. You do this only once per version you install.
+
+### macOS 15 Sequoia or later
+
+macOS 15 removed the old right-click shortcut, so you allow the app in System Settings.
+
+1. Open **Applications** in Finder and double-click **Tuckbox**.
+2. macOS says **"Tuckbox" Not Opened** (or that Apple could not verify it). Click **Done**.
+   Don't click **Move to Trash**.
+3. Open the **Apple menu  → System Settings → Privacy & Security**.
+4. Scroll down to the **Security** section. You'll see **"Tuckbox" was blocked to protect your Mac.**
+   Click **Open Anyway**.
+5. Confirm with **Touch ID** or your **Mac login password**, then click **Open Anyway** again if macOS asks.
+
+Tuckbox opens, and macOS won't ask again for this version.
+
+> [!TIP]
+> The **Open Anyway** button shows only for about an hour after you tried to open the app. If it isn't there,
+> double-click Tuckbox in Applications again, click **Done**, and go back to Privacy & Security.
+
+### macOS 12 Monterey, 13 Ventura or 14 Sonoma
+
+1. Open **Applications** in Finder.
+2. **Right-click** (or Control-click) **Tuckbox** and choose **Open**.
+3. In the message that appears, click **Open**.
+
+If you only see **Cancel** or **Move to Trash**, use the macOS 15 steps above: the **Open Anyway** button is in
+**System Settings → Privacy & Security** on these versions too.
+
+<details>
+<summary><b>Another way: allow it from Terminal (any macOS version)</b></summary>
+
+If you're comfortable with Terminal, this one command clears the "downloaded from the internet" flag on Tuckbox
+only. Do this only for a Tuckbox you downloaded from this page.
+
+```sh
+xattr -dr com.apple.quarantine /Applications/Tuckbox.app
+```
+
+Then open Tuckbox normally.
+
+</details>
+
+Apple's own guide to these steps: [Safely open apps on your Mac](https://support.apple.com/en-us/102445).
+
+**You're in.** Tuckbox shows its icon in the menu bar at the top right of your screen. Press **`⌘ ⇧ V`** in any app
+to open it. Copy something, and it appears in the list.
+
+## ⌨️ Step 5: Allow pasting
+
+Tuckbox pastes into the app you were using by pressing `⌘ V` for you. macOS asks your permission for that the
+first time.
+
+1. Copy something, press **`⌘ ⇧ V`**, pick an item and press **`Enter`**.
+2. If macOS says Tuckbox would like to control this computer using accessibility features, click
+   **Open System Settings**. (You can also go to **System Settings → Privacy & Security → Accessibility**
+   yourself.)
+3. Turn on the switch next to **Tuckbox**. Confirm with Touch ID or your password.
+4. If macOS asks whether Tuckbox may control **System Events**, click **Allow** (or **OK**).
+5. Try the paste again.
+
+Without this permission, Tuckbox still saves your history, and `⌘ C` in Tuckbox copies an item so you can paste it
+yourself.
+
+## 🧩 Step 6: Add the Chrome extension
+
+*Optional. Needed only if you want Tuckbox to fill and save passwords in Chrome.*
+
+The extension comes inside the Tuckbox app, and Tuckbox puts a copy in its folder every time it starts. You add it
+to Chrome once, as a developer extension. A Chrome Web Store version is planned.
+
+1. In Tuckbox, open **Settings** (the gear icon) and scroll to **Browser Extension**. Click **Show folder**.
+   Finder opens a folder named **Chrome Extension**. Leave that window open.
+2. In Chrome, type **`chrome://extensions`** in the address bar and press `Return`.
+3. Turn on **Developer mode** (the switch at the top right).
+4. Click **Load unpacked**, choose the **Chrome Extension** folder from step 1, and click **Select**.
+
+   > Tip: in the file picker, press **`⌘ ⇧ G`**, paste
+   > `~/Library/Application Support/Tuckbox/Chrome Extension` and press `Return`.
+
+5. Click the puzzle-piece icon in Chrome's toolbar and **pin Tuckbox**, so its icon stays visible.
+6. Click the Tuckbox icon. If it shows your logins or says **Tuckbox is locked**, it's connected.
+
+> [!IMPORTANT]
+> Keep the **Chrome Extension** folder where it is. Chrome loads the extension from it every time. If you delete or
+> move it, Chrome turns the extension off.
+
+The extension works only while the Tuckbox app is running on your Mac, and it keeps no passwords in Chrome.
+
+## 🔑 Step 7: Set up the password vault
+
+*Optional. The clipboard history works without it.*
+
+1. In Tuckbox, open the **Passwords** tab.
+2. Choose a **master password** (at least 8 characters) and type it twice. Use one you'll remember: Tuckbox can't
+   see or reset it.
+3. Leave **Unlock with Touch ID or my Tuckbox PIN on this Mac** on if you want quick unlocks, and click
+   **Create vault**.
+4. **Save your recovery key.** It's shown only once. Click **Save as file…**, print it or write it down, and keep it
+   away from this Mac. Then delete the file. Tick **I've saved my recovery key** and click **Continue**.
+5. To unlock with a PIN instead of Touch ID, or on a Mac without Touch ID, set one in
+   **Settings → Locked Items → Set PIN**.
+
+**Bring your passwords over (optional).** Export a CSV from RoboForm, Chrome or your current password manager,
+then click **Import** in the Passwords tab and choose the file. Tuckbox shows what it found before it imports
+anything. Afterwards, **delete the CSV file and empty the Trash**: it holds your passwords as plain text.
+
+## 🔄 Updating
+
+1. Download the new DMG from the [latest release](https://github.com/oyegohar/tuckbox/releases/latest).
+2. Quit Tuckbox: click its menu bar icon and choose **Quit Tuckbox**.
+3. Open the new DMG and drag Tuckbox onto Applications. Click **Replace** when asked.
+4. Open Tuckbox and allow it again as in [Step 4](#-step-4-open-it-the-first-time). macOS treats each new version
+   as a new app.
+5. Using the extension? Open `chrome://extensions` and click the reload arrow on the Tuckbox card.
+
+Your history, settings and vault stay in `~/Library/Application Support/Tuckbox` and aren't touched by an update.
+
+After an update you may need to:
+
+- **Turn on pasting again.** If `Enter` stops pasting, see [Paste stopped working](#paste-stopped-working).
+- **Allow Keychain access.** If macOS asks whether Tuckbox may use **Tuckbox Safe Storage** in your keychain, enter
+  your Mac login password and click **Always Allow**. That's where Touch ID unlock keeps your vault key.
+- **Enter your master password once.** If Touch ID can't unlock the vault after an update, Tuckbox asks for your
+  master password one time and then Touch ID works again.
+
+Tuckbox doesn't go online to check for updates. To hear about new versions, click **Watch → Custom → Releases** on
+[this repository](https://github.com/oyegohar/tuckbox).
+
+## 🗑️ Uninstalling
+
+1. Quit Tuckbox from its menu bar icon.
+2. Drag **Tuckbox** from Applications to the Trash.
+3. In Chrome, open `chrome://extensions` and click **Remove** on Tuckbox.
+
+That leaves your data in place, in case you reinstall. To delete it too:
+
+> [!WARNING]
+> This permanently deletes your clipboard history **and your password vault**. Export or copy anything you need
+> first.
+
+4. In Finder, choose **Go → Go to Folder…**, paste `~/Library/Application Support/` and press `Return`.
+5. Move the **Tuckbox** folder to the Trash, and empty the Trash.
+6. Optional: open **Keychain Access**, search for **Tuckbox Safe Storage** and delete it.
+
+## 🛠️ Troubleshooting
+
+### "Open Anyway" isn't in Privacy & Security
+
+The button appears only after you've tried to open Tuckbox, and only for about an hour. Double-click Tuckbox in
+Applications, click **Done**, and look again. Make sure you're opening the copy in **Applications**, not the one on
+the disk image.
+
+### macOS says Tuckbox "is damaged and can't be opened"
+
+First [check the SHA-256](#-step-2-download-tuckbox). If it doesn't match, download the DMG again. If it matches,
+the download is intact and macOS is blocking it because of the internet flag: use the
+[Terminal command in Step 4](#-step-4-open-it-the-first-time), then open Tuckbox.
+
+### `⌘ ⇧ V` doesn't open Tuckbox
+
+Another app may already use that shortcut. Click the Tuckbox icon in the menu bar, choose **Settings...**, and pick
+another shortcut under **Keyboard Shortcuts**. Also check that the menu bar shows **✓ Monitoring Active**.
+
+### Paste stopped working
+
+macOS ties the Accessibility permission to one exact copy of an app, so it can stop working after an update.
+
+1. Open **System Settings → Privacy & Security → Accessibility**.
+2. Select **Tuckbox** and click **−** to remove it.
+3. Click **+**, choose **Tuckbox** in Applications, and turn its switch on.
+4. Quit Tuckbox and open it again.
+
+### Nothing new appears in the history
+
+- Click the Tuckbox menu bar icon. If it says **✓ Private Mode On**, click it to turn Private Mode off.
+- If it says **Monitoring Paused**, click it to turn monitoring back on.
+- If **Block sensitive items** is on in Settings, things that look like passwords, API keys or tokens aren't saved.
+
+### The extension says "Tuckbox isn't running" or "isn't connected yet"
+
+1. Make sure Tuckbox is open (its icon is in the menu bar).
+2. Quit Tuckbox and open it again. On start it registers itself with Chrome.
+3. In `chrome://extensions`, click the reload arrow on the Tuckbox card, then reload the web page.
+
+### The extension doesn't offer to fill on a site
+
+- Unlock Tuckbox first: click the extension icon and follow the unlock prompt on your Mac.
+- If you once clicked **Never for this site**, unlock the vault, open **Settings → Password Vault** and click
+  **Clear** next to **Never-save sites**.
+- Some sites build their sign-in form in an unusual way. Open the extension popup and use **Fill on this page**.
+
+### Still stuck?
+
+[Open an issue](https://github.com/oyegohar/tuckbox/issues/new/choose) with your macOS version, your Mac's chip,
+the Tuckbox version and what you see. Never include passwords, notes or anything from your vault.
