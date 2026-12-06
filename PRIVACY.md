@@ -8,8 +8,8 @@ the app and its extension don't send your data anywhere.
 ## What Tuckbox collects
 
 Nothing. Tuckbox has no servers, no sign-up and no tracking. Its code makes no network requests. The only time it
-opens anything online is when you click a link to the author's website (husnaingohar.com), which opens in your
-browser.
+opens anything online is when you click a link to the author's website (husnaingohar.com) or **See releases** in
+Settings → Updates (this GitHub repository). Those open in your browser.
 
 Because Tuckbox doesn't go online, it can't check for updates by itself. You can watch this repository's releases
 instead.

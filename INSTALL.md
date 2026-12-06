@@ -189,7 +189,8 @@ After an update you may need to:
   master password one time and then Touch ID works again.
 
 Tuckbox doesn't go online to check for updates. To hear about new versions, click **Watch → Custom → Releases** on
-[this repository](https://github.com/oyegohar/tuckbox).
+[this repository](https://github.com/oyegohar/tuckbox). In Tuckbox, **Settings → Updates** shows your version, and
+**See releases** opens this repository's list of versions.
 
 ## 🧹 Uninstalling
 

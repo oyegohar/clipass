@@ -120,7 +120,7 @@ The extension comes inside the app. Tuckbox → **Settings → Browser Extension
 ## 🛡️ Privacy and security
 
 - **No account, no sign-up, no analytics, no ads.** Tuckbox makes no network requests of its own. Links to the
-  author's website open in your browser only when you click them.
+  author's website and to this page open in your browser only when you click them.
 - **Your data lives in one folder** on your Mac: `~/Library/Application Support/Tuckbox`.
 - **The vault is encrypted** with AES-256-GCM. Your master password is turned into a key with scrypt and is never
   saved. Touch ID and PIN unlock keep the vault key in the macOS Keychain.
@@ -156,7 +156,8 @@ vault can't be opened, by you or anyone else.
 
 **How do I hear about updates?**
 Tuckbox doesn't connect to the internet, so it can't check for new versions itself. On this page, click
-**Watch → Custom → Releases** to get an email when a new version is out.
+**Watch → Custom → Releases** to get an email when a new version is out. In the app, **Settings → Updates → See
+releases** opens the list of versions.
 
 **Where's the source code?**
 Tuckbox is free to use, but its source code isn't public. This repository holds the downloads, the guides and the
