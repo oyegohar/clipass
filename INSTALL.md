@@ -110,7 +110,7 @@ Apple's own guide to these steps: [Safely open apps on your Mac](https://support
 **You're in.** Tuckbox shows its icon in the menu bar at the top right of your screen. Press **`⌘ ⇧ V`** in any app
 to open it. Copy something, and it appears in the list.
 
-## ⌨️ Step 5: Allow pasting
+## 📋 Step 5: Allow pasting
 
 Tuckbox pastes into the app you were using by pressing `⌘ V` for you. macOS asks your permission for that the
 first time.
@@ -191,7 +191,7 @@ After an update you may need to:
 Tuckbox doesn't go online to check for updates. To hear about new versions, click **Watch → Custom → Releases** on
 [this repository](https://github.com/oyegohar/tuckbox).
 
-## 🗑️ Uninstalling
+## 🧹 Uninstalling
 
 1. Quit Tuckbox from its menu bar icon.
 2. Drag **Tuckbox** from Applications to the Trash.
@@ -207,7 +207,7 @@ That leaves your data in place, in case you reinstall. To delete it too:
 5. Move the **Tuckbox** folder to the Trash, and empty the Trash.
 6. Optional: open **Keychain Access**, search for **Tuckbox Safe Storage** and delete it.
 
-## 🛠️ Troubleshooting
+## 🔧 Troubleshooting
 
 ### "Open Anyway" isn't in Privacy & Security
 
