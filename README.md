@@ -20,9 +20,14 @@ them in Chrome with the Tuckbox extension.
 - 🧩 **Chrome extension** that fills your logins and offers to save new ones
 - 🏠 **Local only:** no account, no cloud, no tracking. Tuckbox never sends your data anywhere
 
+<p align="center">
+  <a href="https://github.com/oyegohar/tuckbox/releases/latest"><img src="assets/buttons/download.png" width="420" alt="Download for Mac: free, Apple silicon, macOS 12 or later"></a>
+  <a href="INSTALL.md"><img src="assets/buttons/install-guide.png" width="420" alt="Install guide: every step, with screenshots"></a>
+</p>
+
 > [!IMPORTANT]
 > Tuckbox isn't notarized by Apple yet, so the first time you open it macOS blocks it. You allow it once in
-> System Settings. **[The install guide](INSTALL.md)** shows every click.
+> System Settings. **[The install guide](INSTALL.md)** shows every click, with screenshots.
 
 ## 📸 Screenshots
 
@@ -45,10 +50,15 @@ them in Chrome with the Tuckbox extension.
 
 1. Download **`Tuckbox-1.2.1-arm64.dmg`** from the [latest release](https://github.com/oyegohar/tuckbox/releases/latest).
 2. Open it and drag Tuckbox into Applications.
-3. Open Tuckbox once, then allow it in **System Settings → Privacy & Security → Open Anyway**.
+3. Open Tuckbox. When macOS says it was **Not Opened**, click **Done** (not Move to Trash).
+4. Go to **System Settings → Privacy & Security**, click **Open Anyway**, then **Open Anyway** again.
 
-That's the short version. **[INSTALL.md](INSTALL.md)** has every step with the exact buttons, for macOS 12 to the
+That's the short version. **[INSTALL.md](INSTALL.md)** has every step with screenshots, for macOS 12 to the
 latest, plus the Chrome extension, updating, uninstalling and fixes for common problems.
+
+<p align="center">
+  <a href="INSTALL.md"><img src="assets/buttons/install-guide.png" width="420" alt="Install guide: every step, with screenshots"></a>
+</p>
 
 **Requirements:** a Mac with Apple silicon (M1 or newer) and macOS 12 Monterey or later. Intel Macs aren't
 supported yet. The extension needs Google Chrome 116 or later.

@@ -4,6 +4,9 @@ This guide takes about five minutes. It covers the Mac app, the first-time secur
 Chrome extension. At the end are [updating](#-updating), [uninstalling](#-uninstalling) and
 [fixes for common problems](#-troubleshooting).
 
+The screenshots are from macOS 27 in dark mode. Other versions look a little different, but the buttons have the
+same names.
+
 **Contents**
 
 1. [Check your Mac](#-step-1-check-your-mac)
@@ -56,6 +59,9 @@ Each release lists a SHA-256 for the DMG in its notes and in `SHA256SUMS.txt`. T
 1. Double-click **`Tuckbox-1.2.1-arm64.dmg`** in Downloads. A window opens with the Tuckbox icon and an
    Applications folder.
 2. **Drag the Tuckbox icon onto the Applications folder.**
+
+   <img src="assets/install/01-dmg-window.png" width="540" alt="The Tuckbox disk image window: the Tuckbox icon on the left, an arrow, and the Applications folder on the right.">
+
 3. Close the window, then eject the disk: in Finder's sidebar, click the ⏏ next to **Tuckbox 1.2.1**.
 
 Always open Tuckbox from your Applications folder, not from the disk image.
@@ -69,12 +75,22 @@ Pick the steps for your macOS version. You do this only once per version you ins
 macOS 15 removed the old right-click shortcut, so you allow the app in System Settings.
 
 1. Open **Applications** in Finder and double-click **Tuckbox**.
-2. macOS says **"Tuckbox" Not Opened** (or that Apple could not verify it). Click **Done**.
-   Don't click **Move to Trash**.
+2. macOS says **"Tuckbox" Not Opened**. Click **Done**.
+   **Don't click Move to Trash**, even though it's the blue, highlighted button: it moves Tuckbox to the Trash.
+
+   <img src="assets/install/02-not-opened.png" width="300" alt="The macOS message: &quot;Tuckbox&quot; Not Opened. Apple could not verify &quot;Tuckbox&quot; is free of malware. The Done button is highlighted, below the blue Move to Trash button.">
+
 3. Open the **Apple menu  → System Settings → Privacy & Security**.
 4. Scroll down to the **Security** section. You'll see **"Tuckbox" was blocked to protect your Mac.**
    Click **Open Anyway**.
-5. Confirm with **Touch ID** or your **Mac login password**, then click **Open Anyway** again if macOS asks.
+
+   <img src="assets/install/03-open-anyway.png" width="548" alt="System Settings, Privacy &amp; Security, Security section: &quot;Tuckbox&quot; was blocked to protect your Mac, with the Open Anyway button highlighted.">
+
+5. macOS asks **Open "Tuckbox"?** Click **Open Anyway**. Again, **Move to Trash** is the blue button: skip it.
+
+   <img src="assets/install/04-open-anyway-confirm.png" width="300" alt="The macOS message: Open &quot;Tuckbox&quot;? The Open Anyway button is highlighted, between Move to Trash and Done.">
+
+6. If macOS asks, confirm with **Touch ID** or your **Mac login password**.
 
 Tuckbox opens, and macOS won't ask again for this version.
 
@@ -116,10 +132,14 @@ Tuckbox pastes into the app you were using by pressing `⌘ V` for you. macOS as
 first time.
 
 1. Copy something, press **`⌘ ⇧ V`**, pick an item and press **`Enter`**.
-2. If macOS says Tuckbox would like to control this computer using accessibility features, click
-   **Open System Settings**. (You can also go to **System Settings → Privacy & Security → Accessibility**
-   yourself.)
+2. If macOS asks you to give Tuckbox access, click **Open System Settings**. You can also go there yourself:
+   **System Settings → Privacy & Security → Device Control and Data Access**. On older macOS versions this list
+   is called **Accessibility**.
 3. Turn on the switch next to **Tuckbox**. Confirm with Touch ID or your password.
+   If Tuckbox isn't in the list, click **+** at the bottom, choose **Tuckbox** in Applications, and turn it on.
+
+   <img src="assets/install/05-device-control.png" width="420" alt="System Settings, Device Control and Data Access: the switch next to Tuckbox is on and highlighted. The other apps in the list are blurred.">
+
 4. If macOS asks whether Tuckbox may control **System Events**, click **Allow** (or **OK**).
 5. Try the paste again.
 
@@ -135,9 +155,15 @@ to Chrome once, as a developer extension. A Chrome Web Store version is planned.
 
 1. In Tuckbox, open **Settings** (the gear icon) and scroll to **Browser Extension**. Click **Show folder**.
    Finder opens a folder named **Chrome Extension**. Leave that window open.
+
+   <img src="assets/install/06-tuckbox-settings-extension.png" width="760" alt="Tuckbox Settings, Browser Extension: Not connected yet, ready for Chrome. The Show folder button is highlighted. Below are the three steps and the folder path.">
+
 2. In Chrome, type **`chrome://extensions`** in the address bar and press `Return`.
 3. Turn on **Developer mode** (the switch at the top right).
 4. Click **Load unpacked**, choose the **Chrome Extension** folder from step 1, and click **Select**.
+
+   <img src="assets/install/07-chrome-extensions.png" width="700" alt="Chrome's Extensions page with Developer mode switched on and the Load unpacked button, both highlighted. Below, the Tuckbox 1.2.1 extension card.">
+
 
    > Tip: in the file picker, press **`⌘ ⇧ G`**, paste
    > `~/Library/Application Support/Tuckbox/Chrome Extension` and press `Return`.
@@ -156,6 +182,9 @@ The extension works only while the Tuckbox app is running on your Mac, and it ke
 *Optional. The clipboard history works without it.*
 
 1. In Tuckbox, open the **Passwords** tab.
+
+   <img src="assets/install/08-vault-setup.png" width="640" alt="Tuckbox's Passwords tab, first visit: Set up your password vault, with fields for the master password, an option to unlock with Touch ID or a PIN, and the Create vault button.">
+
 2. Choose a **master password** (at least 8 characters) and type it twice. Use one you'll remember: Tuckbox can't
    see or reset it.
 3. Leave **Unlock with Touch ID or my Tuckbox PIN on this Mac** on if you want quick unlocks, and click
@@ -229,9 +258,10 @@ another shortcut under **Keyboard Shortcuts**. Also check that the menu bar show
 
 ### Paste stopped working
 
-macOS ties the Accessibility permission to one exact copy of an app, so it can stop working after an update.
+macOS ties this permission to one exact copy of an app, so it can stop working after an update.
 
-1. Open **System Settings → Privacy & Security → Accessibility**.
+1. Open **System Settings → Privacy & Security → Device Control and Data Access** (called **Accessibility** on
+   older macOS versions).
 2. Select **Tuckbox** and click **−** to remove it.
 3. Click **+**, choose **Tuckbox** in Applications, and turn its switch on.
 4. Quit Tuckbox and open it again.
