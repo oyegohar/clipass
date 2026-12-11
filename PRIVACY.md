@@ -74,8 +74,7 @@ Keychain Access and delete **Clipass Safe Storage** (and **Tuckbox Safe Storage*
 
 ## Changes
 
-If a future version changes any of this, for example the planned Pro version, this page will say so before that
-version is released.
+If a future version changes any of this, this page will say so before that version is released.
 
 ## Contact
 

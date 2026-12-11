@@ -148,11 +148,6 @@ The extension comes inside the app. Clipass → **Settings → Browser Extension
 
 More detail: [PRIVACY.md](PRIVACY.md). To report a security problem: [SECURITY.md](SECURITY.md).
 
-## 💸 Free now, Pro later
-
-Clipass is free to download and use. A paid **Pro** version with more features is planned for later and will be
-released separately. Everything you save stays in your own folder either way.
-
 ## ❓ FAQ
 
 **Why does macOS block Clipass the first time?**
