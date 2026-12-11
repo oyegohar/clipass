@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.3.0 · 11 December 2026
+
+**Tuckbox is now Clipass.** Same app, new name: "Tuckbox" was already used by other products.
+
+- **Runs on Intel Macs too.** One download, `Clipass-1.3.0-universal.dmg`, works on Apple silicon and Intel Macs
+  with macOS 12 or later.
+- **Your data comes with you.** On its first start, Clipass moves your history, settings and vault from
+  `~/Library/Application Support/Tuckbox` to `~/Library/Application Support/Clipass`, and leaves a link with the old
+  name so Chrome keeps finding the extension. [Coming from Tuckbox](INSTALL.md#coming-from-tuckbox) has the steps.
+- **New extension popup:** tabs for This site, Logins, Notes and Generator. The login you pick opens as a card
+  with clearly labelled **Username · Copy** and **Password · Copy** buttons and **Fill on this page**. After you copy a
+  password, a countdown shows when Clipass clears it from the clipboard (90 seconds). Tooltips on every icon, full
+  keyboard use, and dark and light mode. The fill menu on sign-in pages and the save prompt have the new look too.
+- **Safer filling.** The popup never receives your saved passwords. A page gets a login only after the extension
+  checks that the login belongs to that page's site.
+- Site matching uses a fresh copy of the Public Suffix List.
+
+After updating, Clipass asks for your master password once, because the Touch ID key was saved under the old name.
+
 ## 1.2.1 · 6 December 2026
 
 The first public release of Tuckbox (earlier versions were private, under the name ClipStack).

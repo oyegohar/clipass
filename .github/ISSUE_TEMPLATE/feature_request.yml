@@ -1,11 +1,11 @@
 name: Idea or feature request
-description: Suggest something that would make Tuckbox better.
+description: Suggest something that would make Clipass better.
 labels: [enhancement]
 body:
   - type: textarea
     id: idea
     attributes:
-      label: What would you like Tuckbox to do?
+      label: What would you like Clipass to do?
     validations:
       required: true
   - type: textarea
