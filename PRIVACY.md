@@ -27,8 +27,7 @@ Everything lives in one folder: `~/Library/Application Support/Clipass`.
 | Vault key for Touch ID / PIN unlock | macOS Keychain, item "Clipass Safe Storage" | The macOS Keychain |
 | PIN | `clipstack-data.json`, as a scrypt hash | The PIN itself is never stored |
 
-Some file names still say "clipstack", the app's first name. Clipass was called Tuckbox until version 1.3.0: if
-you used Tuckbox, a link named `Tuckbox` in the same place points to the Clipass folder.
+Some file names still say "clipstack", the app's first name.
 
 ### Clipboard
 
@@ -70,7 +69,7 @@ Nobody, including the author, can open your vault without your master password o
 ## Deleting your data
 
 Quit Clipass and delete the folder `~/Library/Application Support/Clipass`. To remove the Keychain item too, open
-Keychain Access and delete **Clipass Safe Storage** (and **Tuckbox Safe Storage**, if you used Tuckbox). [INSTALL.md](INSTALL.md#-uninstalling) has the steps.
+Keychain Access and delete **Clipass Safe Storage**. [INSTALL.md](INSTALL.md#-uninstalling) has the steps.
 
 ## Changes
 

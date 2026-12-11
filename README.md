@@ -160,7 +160,7 @@ No. The clipboard history works on its own. The vault, the Passwords tab and the
 want them.
 
 **Does it work on Intel Macs, Windows or other browsers?**
-Intel Macs, yes: since version 1.3.0 one download runs on Apple silicon and Intel Macs with macOS 12 or later.
+Intel Macs, yes: one download runs on Apple silicon and Intel Macs with macOS 12 or later.
 Windows and other browsers aren't supported yet. The extension is tested in Google Chrome.
 
 **What if I forget my master password?**

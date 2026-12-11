@@ -1,8 +1,8 @@
 # Install Clipass, step by step
 
 This guide takes about five minutes. It covers the Mac app, the first-time security prompt from macOS, and the
-Chrome extension. At the end are [updating](#-updating), [coming from Tuckbox](#coming-from-tuckbox),
-[uninstalling](#-uninstalling) and [fixes for common problems](#-troubleshooting).
+Chrome extension. At the end are [updating](#-updating), [uninstalling](#-uninstalling) and
+[fixes for common problems](#-troubleshooting).
 
 The screenshots are from macOS 27 in dark mode. Other versions look a little different, but the buttons have the
 same names.
@@ -220,28 +220,6 @@ After an update you may need to:
 - **Enter your master password once.** If Touch ID can't unlock the vault after an update, Clipass asks for your
   master password one time and then Touch ID works again.
 
-### Coming from Tuckbox
-
-Clipass is the new name of Tuckbox, from version 1.3.0. Your history, settings, vault and locked notes come with
-you.
-
-1. Quit Tuckbox: click its menu bar icon and choose **Quit Tuckbox**.
-2. Install Clipass as in [Steps 2 to 4](#-step-2-download-clipass).
-3. Open Clipass. On its first start it moves your data from `~/Library/Application Support/Tuckbox` to
-   `~/Library/Application Support/Clipass`, and leaves a link named **Tuckbox** that points to the new folder.
-   Chrome keeps finding the extension through that link, so **don't delete it** unless you add the extension again
-   (below).
-4. **Delete Tuckbox:** drag **Tuckbox** from Applications to the Trash. Don't keep both apps.
-5. **Turn on pasting for Clipass** as in [Step 5](#-step-5-allow-pasting). You can remove Tuckbox from that list.
-6. **Unlock with your master password once.** Touch ID and your PIN work again after that. If macOS asks whether
-   Clipass may use **Clipass Safe Storage** in your keychain, click **Always Allow**.
-7. **Extension:** open `chrome://extensions` and click the reload arrow on the Tuckbox card. It turns into
-   Clipass 1.3.0.
-
-To tidy up later (optional): in Chrome, **Remove** the extension and add it again from the Clipass folder
-([Step 6](#-step-6-add-the-chrome-extension)). Then you can delete the **Tuckbox** link in Application Support, and
-the **Tuckbox Safe Storage** item in Keychain Access.
-
 ### Hearing about new versions
 
 Clipass doesn't go online to check for updates. To hear about new versions, click **Watch → Custom → Releases** on
@@ -261,10 +239,8 @@ That leaves your data in place, in case you reinstall. To delete it too:
 > first.
 
 4. In Finder, choose **Go → Go to Folder…**, paste `~/Library/Application Support/` and press `Return`.
-5. Move the **Clipass** folder to the Trash, and empty the Trash. If you used Tuckbox before, move the **Tuckbox**
-   link there too.
-6. Optional: open **Keychain Access**, search for **Clipass Safe Storage** and delete it (and **Tuckbox Safe
-   Storage**, if it's there).
+5. Move the **Clipass** folder to the Trash, and empty the Trash.
+6. Optional: open **Keychain Access**, search for **Clipass Safe Storage** and delete it.
 
 ## 🔧 Troubleshooting
 
