@@ -14,9 +14,6 @@
 something you copied earlier and paste it. Keep your passwords and private notes in an encrypted vault, and fill
 them in Chrome with the Clipass extension.
 
-> **Clipass was called Tuckbox** until version 1.3.0. Same app, new name, and it now runs on Intel Macs too.
-> Coming from Tuckbox? Your data comes with you: see [Coming from Tuckbox](INSTALL.md#coming-from-tuckbox).
-
 - 📋 **Clipboard history** for text and images, sorted into code, links, emails and more
 - 🔒 **Locked notes** that open only with Touch ID or your PIN
 - 🔑 **Password vault** with a master password, Touch ID unlock and a password generator
